@@ -1,0 +1,19 @@
+Departments
+
+Computer Science Engineering
+
+Mechanical Engineering
+
+Civil Engineering
+
+Electrical Engineering
+
+Electronics Engineering
+
+Artificial Intelligence
+
+Data Science
+
+Management Studies
+
+Applied Sciences
